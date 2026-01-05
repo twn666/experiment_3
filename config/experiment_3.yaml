@@ -1,0 +1,8 @@
+default:
+    - config
+    - override /model: SegNet
+    - _self_
+
+trainer: 
+    device: [0]
+    max_epochs: 150

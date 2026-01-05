@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+
+# 数据集
+data/
+CamVid/
+
+
+# 训练输出
+checkpoints/
+*.pth
+*.ckpt
+
+# 可视化 & 日志
+vis_results/
+runs/
+logs/
+
+# 虚拟环境
+venv/
+.env/
+
+# IDE
+.vscode/
+.idea/

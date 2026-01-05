@@ -1,0 +1,17 @@
+dataset_name: "CamVid"
+dataset_settings:
+    data_path: "/disk/twn/experiment_3/data/CamVid"
+    train_list: "train.txt"
+    val_list: "val.txt"
+    test_list: "test.txt"
+
+    image_size: [352, 480]
+    num_classes: 32
+
+    mean: [0.485, 0.456, 0.406]
+    std: [0.229, 0.224, 0.225]
+
+    augmentations:
+        random_crop: true
+        random_flip: true
+        scale: [0.5, 2.0]

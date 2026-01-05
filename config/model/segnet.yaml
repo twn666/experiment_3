@@ -1,0 +1,7 @@
+model_name: "SegNet"
+model_settings:
+    input_channels: 3
+    num_classes: 32
+    pretrained: False
+    dropout: 0.0
+    lr: 0.01
